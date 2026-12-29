@@ -1,7 +1,7 @@
 plugins {
     java
     id("org.springframework.boot") version "4.1.1"
-    id("com.google.cloud.tools.jib") version "3.5.4"
+    id("com.google.cloud.tools.jib") version "3.5.6"
 }
 
 group = "com.vocabler"
